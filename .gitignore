@@ -1,0 +1,8 @@
+.env
+vendor/
+storage/logs/*.log
+*.log
+.idea/
+.vscode/
+*.swp
+*~

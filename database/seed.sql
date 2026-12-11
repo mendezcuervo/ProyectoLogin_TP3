@@ -1,0 +1,7 @@
+-- Datos de prueba (seed).
+-- La contraseña se hashea desde PHP (tests/seed.php); no se almacena en texto plano.
+-- Usuario de prueba:
+--   nombre:   Demo
+--   apellido: Usuario
+--   email:    demo@example.com
+--   password: DemoPass123!
