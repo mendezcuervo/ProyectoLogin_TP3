@@ -31,37 +31,6 @@ Sistema de autenticación desarrollado como trabajo práctico para la materia An
 - **Frontend:** HTML5 semántico, CSS3 moderno (Flexbox y Grid), JavaScript Vanilla (Fetch API, async/await).
 - **Servidor:** Apache (XAMPP) o servidor embebido de PHP.
 
-## Estructura del proyecto
-```
-login_app/
-├── app/
-│   ├── bootstrap.php
-│   ├── Controllers/AuthController.php
-│   ├── Middleware/AuthMiddleware.php
-│   ├── Models/User.php
-│   ├── Services/AuthService.php
-│   ├── Services/CsrfService.php
-│   ├── Helpers/SecurityHelper.php
-│   ├── Helpers/ResponseHelper.php
-│   ├── View.php
-│   └── views/auth/{login,register,dashboard}.php
-├── database/
-│   ├── schema.sql
-│   └── seed.sql
-├── public/
-│   ├── index.php
-│   ├── login.php
-│   ├── register.php
-│   ├── dashboard.php
-│   └── logout.php
-│   └── assets/{css,js}
-├── storage/logs/
-├── tests/
-├── .env.example
-├── .env
-├── .gitignore
-└── README.md
-```
 
 ## Instalación y ejecución
 
